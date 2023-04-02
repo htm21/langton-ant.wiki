@@ -3,7 +3,7 @@ Bienvenue sur la page ressourçant l'avancement de notre projet : La Fourmi de L
 - Partie **Graphique** (tkinter) par Ahmad ⏳
 - Partie sur les **Main Functions** par Francesco ⏳
 - Partie sur les **Fonctions Secondaires** par Yasmine et Daniel ⏳
-- Partie **Bonus** par l'ensemble du groupe 🔜
+- Partie **Bonus** par l'ensemble du groupe ⏳
 
 
 
