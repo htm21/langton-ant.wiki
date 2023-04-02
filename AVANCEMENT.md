@@ -9,6 +9,6 @@ Bienvenue sur la page ressourçant l'avancement de notre projet : La Fourmi de L
 
 
 
-_Pourcentage de l'avancement actuel ≈ 750%_
+_Pourcentage de l'avancement actuel ≈ 75%_
 
 
