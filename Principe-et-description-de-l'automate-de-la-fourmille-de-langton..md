@@ -8,6 +8,6 @@ Au fur et à mesure que la fourmi continue de se déplacer, des motifs complexes
 Regles du jeu :
 La fourmille de Langton suit des règles simples pour se déplacer et changer la couleur des cases qu'elle traverse sur une grille. Voici les règles de base :
 
-Si la fourmi est sur une case blanche, elle change la couleur de la case en noir, tourne à droite et avance d'une case.
-Si la fourmi est sur une case noire, elle change la couleur de la case en blanc, tourne à gauche et avance d'une case.
+-Si la fourmi est sur une case blanche, elle change la couleur de la case en noir, tourne à droite et avance d'une case.
+-Si la fourmi est sur une case noire, elle change la couleur de la case en blanc, tourne à gauche et avance d'une case.
 Ces règles simples donnent lieu à des comportements complexes et apparemment chaotiques lorsque la fourmi continue de se déplacer sur la grille. Des motifs intéressants et imprévus peuvent émerger à partir de ces règles simples
