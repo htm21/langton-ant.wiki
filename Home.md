@@ -1,4 +1,4 @@
-### # Bienvenue sur le wiki de notre projet **La Fourmi de Langton**
+###  Bienvenue sur le wiki de notre projet **La Fourmi de Langton**
 
 ***
 
